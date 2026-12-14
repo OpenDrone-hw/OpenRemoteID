@@ -700,7 +700,7 @@
         "uuid": "5e56902e-f242-402e-910f-425eb25e7999"
       }
     ],
-    "used_designators": "LDO2,LED2,RF2,SW2,U2-3",
+    "used_designators": "#PWR2-4,C2-6,D2,LDO2,LED2,R2-5,RF2,SW2,TP2-5,U2-3",
     "variants": []
   },
   "sheets": [
