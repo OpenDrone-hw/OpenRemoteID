@@ -6,6 +6,8 @@ validated, certified or released product. The KiCad files are the hardware
 authority; `hardware/DESIGN.md` states the boundary between the checked-in
 design and design intent and lists the placed devices.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Architecture
 
 Implemented: six placed devices, ESP32-C3-MINI-1-N4 (`U2`), ATGM336H-5NR-32
