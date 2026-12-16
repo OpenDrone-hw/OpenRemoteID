@@ -6057,7 +6057,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS14"
 			(at 103.1875 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
