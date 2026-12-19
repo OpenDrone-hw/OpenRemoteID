@@ -22,7 +22,7 @@ Treat every other architecture, pin mapping, dimension, performance and
 compliance statement as intent until the design or test evidence proves it.
 Do not claim certification, compliance, approval, current draw, RF range,
 board size or BOM cost without product-level evidence in this repository.
-The Remote ID module research (`research/remote-id-modules.md`) is sourced reference material: a competitor claim or a component
+The firmware research (`research/remote-id-firmware.md`) is sourced reference material: a competitor claim or a component
 datasheet does not establish product behaviour.
 
 ## Repo
