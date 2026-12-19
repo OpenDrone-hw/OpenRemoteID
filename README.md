@@ -5,13 +5,6 @@
 Open hardware for a standalone broadcast Remote ID module built around an
 ESP32-C3-MINI-1 radio module and an ATGM336H GNSS receiver.
 
-## Status
-
-This repository is an incomplete hardware concept, not a compliant or released
-product. The KiCad schematic contains six placed devices and does not pass ERC; run it
-for the current findings. The two-layer PCB contains the same six footprints and
-no routed tracks, vias or copper zones. No firmware is present.
-
 The intended interfaces are 5 V power, ground, UART RX/TX, a GNSS antenna on
 U.FL, a status LED and a push button. See [hardware/DESIGN.md](hardware/DESIGN.md)
 for the boundary between checked-in design facts and design intent.
@@ -23,7 +16,7 @@ for the boundary between checked-in design facts and design intent.
 - `hardware/lib.kicad_sym`, `hardware/lib.pretty/`, `hardware/lib.3dshapes/`:
   project-local libraries
 - `hardware/DESIGN.md`: design boundary, design intent and datasheet links
-- Remote ID module market research (reference material, not product evidence): [research/remote-id-modules.md](research/remote-id-modules.md)
+- Open-source Remote ID firmware (reference material, not product evidence): [research/remote-id-firmware.md](research/remote-id-firmware.md)
 
 ## Regulatory position
 
